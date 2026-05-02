@@ -1,0 +1,18 @@
+[submodule "server-registry"]
+	path = server-registry
+	url = https://github.com/chandupakkurthi-hash/server-registry.git
+[submodule "web-ui"]
+	path = web-ui
+	url = https://github.com/chandupakkurthi-hash/web-ui.git
+[submodule "auth-service"]
+	path = auth-service
+	url = https://github.com/chandupakkurthi-hash/auth-service.git
+[submodule "property-service"]
+	path = property-service
+	url = https://github.com/chandupakkurthi-hash/property-service.git
+[submodule "billing-support-service"]
+	path = billing-support-service
+	url = https://github.com/chandupakkurthi-hash/billing-support-service.git
+[submodule "api-gateway-service"]
+	path = api-gateway-service
+	url = https://github.com/chandupakkurthi-hash/api-gateway-service.git
