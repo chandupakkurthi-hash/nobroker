@@ -3,7 +3,7 @@ services:
     build: 
       context: ./server-registry
       dockerfile: Dockerfile
-    container_name: nobroker-registry
+    container_name: server-registry
     ports:
       - "8761:8761"
     env_file:
@@ -13,7 +13,7 @@ services:
 
   postgres-db:
     image: postgres:15-alpine
-    container_name: nobroker-db
+    container_name: postgres-db
     environment:
       - POSTGRES_USER=postgres
       - POSTGRES_PASSWORD=nobroker
@@ -28,7 +28,7 @@ services:
   api-gateway-service:
     build:
       context: ./api-gateway-service
-    container_name: nobroker-api-gateway-service
+    container_name: api-gateway-service
     ports:
       - 8080:8080
     env_file:
@@ -41,7 +41,7 @@ services:
   auth-service:
     build:
       context: ./auth-service
-    container_name: nobroker-auth-service
+    container_name: auth-service
     ports:
       - 8083:8083
     env_file:
@@ -55,7 +55,7 @@ services:
   property-service:
     build:
       context: ./property-service
-    container_name: nobroker-property-service
+    container_name: property-service
     ports:
       - 8082:8082
     env_file:
@@ -69,7 +69,7 @@ services:
   billing-support-service:
     build:
       context: ./billing-support-service
-    container_name: nobroker-billing-support-service
+    container_name: billing-support-service
     ports:
       - 8084:8084
     env_file:
@@ -84,7 +84,7 @@ services:
     build:
       context: ./web-ui
       dockerfile: Dockerfile
-    container_name: nobroker-web-ui
+    container_name: web-ui
     ports:
       - 8081:8081
     env_file:
